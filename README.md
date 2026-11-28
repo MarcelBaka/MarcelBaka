@@ -6,6 +6,10 @@ I build desktop apps, developer tools and games. Lately, I have been working wit
 
 ## Open source
 
+### [AI Presence](https://github.com/MarcelBaka/ai-presence)
+
+A local Discord presence for Claude Code, Codex and Antigravity. It follows the agent you are actively using and shows the project, activity, session time and token usage when available. [Source and setup](https://github.com/MarcelBaka/ai-presence#install). MIT licensed.
+
 ### [Claude Touch Bar](https://github.com/MarcelBaka/Claude-TouchBar)
 
 A fork of [dawiddrzewiecki/Claude-TouchBar](https://github.com/dawiddrzewiecki/Claude-TouchBar) adapted for older macOS versions. It supports macOS 10.15 Catalina and later, while the original requires macOS 13 or later. The native app shows Claude Code activity, usage limits and project details on the Touch Bar, and lets you answer questions or permission requests with a tap. It also has a floating preview for Macs without a Touch Bar. [Download](https://github.com/MarcelBaka/Claude-TouchBar/releases/latest) - [Setup](https://github.com/MarcelBaka/Claude-TouchBar#install).
