@@ -30,6 +30,8 @@ A local tool for Windows and macOS that shows your Claude Code activity on Disco
 
 ## In development
 
+- **Kreovra** - a PCVR drawing workspace for Meta Quest, with 2D and 3D drawing tools built in Unity.
+- **Chemiczna Wieża** - an educational Godot platformer where a robot climbs a laboratory tower by answering chemistry questions.
 - **Polski na dziś** - a desktop app for learning Polish, with offline lessons, revision and explanations after mistakes.
 - **Zjazd na Bakałarzewo** - a psychological horror game set on a night drive, built in Godot.
 - **Własny Kapitał** - a single-player game about trading on a fictional market and running a company.
