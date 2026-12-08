@@ -30,7 +30,8 @@ A local tool for Windows and macOS that shows your Claude Code activity on Disco
 
 ## In development
 
-- **Kreovra** - a PCVR drawing workspace for Meta Quest, with 2D and 3D drawing tools built in Unity.
+- **Dobranoc** - a calm mobile app prototype for exchanging bedtime messages with someone close, built with Expo and React Native.
+- **Kreovra** - a PCVR drawing workspace for Meta Quest, with 2D and 3D tools, a movable canvas and project saves, built in Unity.
 - **Chemiczna Wieża** - an educational Godot platformer where a robot climbs a laboratory tower by answering chemistry questions.
 - **Polski na dziś** - a desktop app for learning Polish, with offline lessons, revision and explanations after mistakes.
 - **Zjazd na Bakałarzewo** - a psychological horror game set on a night drive, built in Godot.
