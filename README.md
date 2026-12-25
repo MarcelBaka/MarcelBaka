@@ -1,10 +1,16 @@
 # Marcel
 
-I build desktop apps, developer tools and games. Lately, I have been working with TypeScript, Godot, Python and Swift.
+I build desktop apps, developer tools and games. Recently I have been working with TypeScript and Electron for VR tooling, alongside Unity, Godot, Python and Swift projects.
 
 [Personal website](https://marcelbaka.github.io/)
 
 ## Open source
+
+### [Maestro Custom Songs](https://github.com/MarcelBaka/maestro-custom-songs)
+
+An unofficial beatmap editor and mod manager for custom songs in the PCVR game Maestro. The Windows app builds and installs Unreal Engine 4.27 song assets; custom songs have been played in a headset with synchronized audio, gestures and orchestra. Game integration is still experimental. [Download](https://github.com/MarcelBaka/maestro-custom-songs/releases/latest) · [Project details](https://github.com/MarcelBaka/maestro-custom-songs#readme).
+
+<a href="https://github.com/MarcelBaka/maestro-custom-songs"><img src="https://raw.githubusercontent.com/MarcelBaka/maestro-custom-songs/main/docs/media/editor.gif" alt="Maestro Custom Songs beatmap editor" width="640"></a>
 
 ### [AI Presence](https://github.com/MarcelBaka/ai-presence)
 
